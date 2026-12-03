@@ -21,6 +21,7 @@ An interactive machine learning simulator built with Streamlit and scikit-learn 
   - [Installation](#installation)
   - [Running the Project](#running-the-project)
 - [Usage](#usage)
+- [Screenshots](#screenshots)
 - [Author](#author)
 
 ---
@@ -93,7 +94,19 @@ ML_Simulator_Project/
 ├── app.py
 ├── model.py
 ├── requirements.txt
-└── utils.py
+├── utils.py
+└── screenshots/
+    ├── 01_landing_page.jpg
+    ├── 02_model_performance.jpg
+    ├── 03_bias_variance_tradeoff.jpg
+    ├── 04_learning_curves.jpg
+    ├── 05_l1_vs_l2_regularisation.jpg
+    ├── 06_statistical_analysis.jpg
+    ├── 07_pdf_download_section.jpg
+    ├── 08_pdf_report_page1.jpg
+    ├── 09_pdf_report_page2.png
+    ├── 10_pdf_report_page3.jpg
+    └── 11_pdf_report_page4.jpg
 ```
 
 ---
@@ -146,6 +159,48 @@ The app will open automatically in your default browser at `http://localhost:850
 3. Adjust **Training Size**, **Noise Level**, and model-specific hyperparameters (`Degree`, `K`, `C`, `Alpha`).
 4. Click **Run Simulation** to train the model and render all evaluation metrics, diagnostic curves, and comparison charts.
 5. Click **Download Full Report (PDF)** at the bottom of the results page to export a PDF summary of your experiment.
+
+---
+
+## Screenshots
+
+### Landing Page & Sidebar Controls
+![Landing Page](screenshots/01_landing_page.jpg)
+
+### Model Performance & Metrics
+![Model Performance](screenshots/02_model_performance.jpg)
+
+### Bias-Variance Tradeoff
+![Bias-Variance Tradeoff](screenshots/03_bias_variance_tradeoff.jpg)
+
+### Learning Curves
+![Learning Curves](screenshots/04_learning_curves.jpg)
+
+### L1 vs L2 Regularisation Comparison
+![L1 vs L2 Regularisation](screenshots/05_l1_vs_l2_regularisation.jpg)
+
+### Statistical Analysis
+![Statistical Analysis](screenshots/06_statistical_analysis.jpg)
+
+### PDF Report Export
+![PDF Download Section](screenshots/07_pdf_download_section.jpg)
+
+<details>
+<summary>View Exported 4-Page PDF Report Output</summary>
+
+#### Page 1 — Configuration & Model Performance
+![PDF Report Page 1](screenshots/08_pdf_report_page1.jpg)
+
+#### Page 2 — Bias-Variance Tradeoff
+![PDF Report Page 2](screenshots/09_pdf_report_page2.png)
+
+#### Page 3 — Learning Curve
+![PDF Report Page 3](screenshots/10_pdf_report_page3.jpg)
+
+#### Page 4 — L1 vs L2 Regularisation & Statistical Regression Line
+![PDF Report Page 4](screenshots/11_pdf_report_page4.jpg)
+
+</details>
 
 ---
 
